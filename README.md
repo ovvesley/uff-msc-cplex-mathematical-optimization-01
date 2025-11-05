@@ -2,6 +2,9 @@
 
 This project uses **CPLEX** and runs in a Docker environment. Follow the steps below to set up and run the project.
 
+![alt text](image-1.png)
+![alt text](image.png)
+
 ## Prerequisites
 
 1. **CPLEX**: Make sure you have the installation file `cplex_studio2211.linux_x86_64.bin`.
