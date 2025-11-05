@@ -1,0 +1,9 @@
+services:
+  cplex_app:
+    build: .
+    container_name: cplex_container
+    tty: true
+    volumes:
+      - .:/app
+    working_dir: /app
+    platform: linux/amd64
